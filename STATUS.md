@@ -1,22 +1,22 @@
 # Status
 
-Last weekly check: 2026-12-21T15:14:47Z
+Last weekly check: 2026-12-28T16:33:19Z
 
 Papers on the site: 2200 (last 45 days)
 
 | Area | Papers |
 |---|---|
-| hep | 561 |
-| condensed | 511 |
-| computing | 260 |
-| optics | 217 |
-| information | 136 |
-| open-systems | 124 |
-| error-correction | 76 |
-| foundations | 68 |
-| atoms | 65 |
-| simulation | 50 |
-| hardware | 45 |
-| sensing | 36 |
-| communication | 29 |
-| qml | 22 |
+| hep | 540 |
+| condensed | 527 |
+| computing | 258 |
+| optics | 231 |
+| information | 133 |
+| open-systems | 120 |
+| atoms | 72 |
+| foundations | 71 |
+| error-correction | 63 |
+| hardware | 48 |
+| simulation | 44 |
+| sensing | 39 |
+| qml | 28 |
+| communication | 26 |
